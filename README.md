@@ -89,3 +89,7 @@ Alle UI-Strings in `src/i18n/de.ts`. Neue Sprachen: Datei anlegen, in `src/i18n/
 - Englische Übersetzung (`src/i18n/en.ts`)
 - Wiederkehrende Aufgaben
 - Native App (React Native mit geteiltem Service-Layer)
+
+## Lizenz
+
+MIT, siehe [LICENSE](LICENSE).
