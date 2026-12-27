@@ -17,6 +17,9 @@ updates:
       # Major muss zur Node-Version in den Workflows passen
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # typescript-eslint unterstützt TypeScript 7 noch nicht
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
